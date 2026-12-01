@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.11.1](https://github.com/matthisholleville/argocd-mcp/compare/v1.11.0...v1.11.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/mark3labs/mcp-go to v1.6.0 ([#33](https://github.com/matthisholleville/argocd-mcp/issues/33)) ([6255c7f](https://github.com/matthisholleville/argocd-mcp/commit/6255c7fc9e33196d17bf4a2548c317d193344915))
+* **deps:** update module github.com/mark3labs/mcp-go to v1.7.0 ([#38](https://github.com/matthisholleville/argocd-mcp/issues/38)) ([9e753b2](https://github.com/matthisholleville/argocd-mcp/commit/9e753b21b8b530d1ac21f20ee29a0105fb228b4d))
+* listen before startup so the liveness probe passes while the vector index builds ([#37](https://github.com/matthisholleville/argocd-mcp/issues/37)) ([5ca60dc](https://github.com/matthisholleville/argocd-mcp/commit/5ca60dc06dda012fc4a038261441e0d8f99a5f25))
+
+
+### Miscellaneous
+
+* **deps:** update ollama chart to 1.96.0 (Ollama 0.40.17) and test that image in e2e ([#36](https://github.com/matthisholleville/argocd-mcp/issues/36)) ([6dc4122](https://github.com/matthisholleville/argocd-mcp/commit/6dc4122948076ec4b534a56f2c57edb85869d7e0))
+
 ## [1.11.0](https://github.com/matthisholleville/argocd-mcp/compare/v1.10.0...v1.11.0) (2026-11-19)
 
 
