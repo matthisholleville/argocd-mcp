@@ -117,14 +117,14 @@ jobs:
 
       - name: Comment diff on PR
         if: steps.diff.outputs.changed == 'true' && github.event.pull_request.head.repo.full_name == github.repository
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4.0.0
         with:
           header: helm-diff
           path: comment.md
 
       - name: Remove diff comment when chart is unchanged
         if: steps.diff.outputs.changed != 'true' && github.event.pull_request.head.repo.full_name == github.repository
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4.0.0
         with:
           header: helm-diff
           delete: true
