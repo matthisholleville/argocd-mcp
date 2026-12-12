@@ -3,7 +3,7 @@ module github.com/matthisholleville/argocd-mcp
 go 1.27.4
 
 require (
-	github.com/mark3labs/mcp-go v1.8.0
+	github.com/mark3labs/mcp-go v1.9.0
 	github.com/philippgille/chromem-go v0.7.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
